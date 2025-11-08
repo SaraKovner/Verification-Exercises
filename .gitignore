@@ -1,0 +1,48 @@
+# Simulation temporary files - exclude these
+*.wlf
+*.vstf
+*.vcd
+*.fsdb
+work/
+transcript
+modelsim.ini
+
+# Xcelium temporary directories - exclude these
+xcelium.d/run.d/temp/
+xcelium.d/run.d/xllibs/
+xcelium.d/run.d/.ncv.lock
+xcelium.d/run.d/.xmlib.lock
+xcelium.d/run.d/.xmrun.lock
+xcelium.d/run.d/.timestamp.ts
+xcelium.d/worklib/
+
+# Keep these log files to show simulation results
+# *.log - KEEP (shows simulation output)
+# *.history - KEEP (shows command history)
+# xrun.key - KEEP (shows run configuration)
+
+# Keep waveform databases to demonstrate successful runs
+# *.shm/ - KEEP (waveform database)
+# *.trn - KEEP (waveform transaction files)
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*~
+*.swp
+*.swo
+.vscode/
+*.sublime-*
+
+# Compilation artifacts that should be excluded
+*.o
+*.so
+*.dll
+*.exe
