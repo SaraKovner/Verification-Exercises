@@ -1,12 +1,12 @@
-# Verilog Exercises
+# 🔌 Verilog Exercises
 
 This directory is designated for Verilog exercises.
 
-## Current Status
+## 🚧 Current Status
 
 Directory is currently empty - ready for future exercises.
 
-## Planned Exercises
+## 📅 Planned Exercises
 
 This directory can contain:
 - Basic Verilog exercises
@@ -14,7 +14,7 @@ This directory can contain:
 - Sequential modules
 - Simple testbenches
 
-## Recommended Structure for Exercises
+## 📂 Recommended Structure for Exercises
 
 ```
 Verilog/
@@ -24,20 +24,20 @@ Verilog/
 └── arithmetic_units/
 ```
 
-## General Guidelines
+## 📝 General Guidelines
 
 - Use `.v` extension for Verilog files
 - Use `_tb.v` extension for testbench files
 - Include comments in code
 - Use clear variable names
 
-## Required Tools
+## 🔧 Required Tools
 
 - Verilog simulator
 - Text editor with Verilog support
 - Synthesis tools (optional)
 
-## Git Repository Notes
+## 📋 Git Repository Notes
 
 - When exercises are added, simulation logs will be preserved
 - Temporary simulation files should not be tracked

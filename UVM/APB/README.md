@@ -1,8 +1,8 @@
-# APB Protocol UVM Testbench
+# 🚌 APB Protocol UVM Testbench
 
 Advanced verification exercise for APB (Advanced Peripheral Bus) protocol using UVM methodology.
 
-## Project Description
+## 📊 Project Description
 
 This project contains a complete verification environment for APB protocol including:
 - UVM Agent with Master and Slave drivers
@@ -10,7 +10,7 @@ This project contains a complete verification environment for APB protocol inclu
 - Sequencer and Sequences for test scenario generation
 - Complete Environment with clock and reset handling
 
-## Project Structure
+## 📂 Project Structure
 
 ### 📁 sv/ - UVM Files
 - `apb_pkg.sv` - Main package
@@ -36,17 +36,17 @@ This project contains a complete verification environment for APB protocol inclu
 - `clkgen.sv` - Clock generator
 - `apb_test_lib.sv` - Test library
 
-## Simulation
+## 🚀 Simulation
 
 This testbench includes a `run.f` file for compilation. Refer to your simulation environment documentation for execution commands.
 
-## Run Parameters
+## ⚙️ Run Parameters
 
 - `+UVM_TESTNAME=simple_test` - Test selection
 - `+UVM_VERBOSITY=UVM_LOW` - Verbosity level
 - `-64` - 64-bit mode
 
-## Verification Features
+## ✅ Verification Features
 
 - ✅ Complete APB protocol verification
 - ✅ Master and Slave transactions
@@ -55,7 +55,7 @@ This testbench includes a `run.f` file for compilation. Refer to your simulation
 - ✅ Full UVM methodology
 - ✅ Configurable test environment
 
-## APB Protocol
+## 📜 APB Protocol
 
 APB is a simple protocol for connecting peripherals in SoC systems:
 - Address phase and Access phase
@@ -63,7 +63,7 @@ APB is a simple protocol for connecting peripherals in SoC systems:
 - Error handling
 - Wait states support
 
-## Waveform Results
+## 📊 Waveform Results
 
 Waveform screenshots and databases are included to demonstrate:
 - APB protocol transactions
@@ -71,13 +71,13 @@ Waveform screenshots and databases are included to demonstrate:
 - Clock and reset behavior
 - Test sequence execution
 
-## Git Repository Notes
+## 📋 Git Repository Notes
 
 - Simulation logs (*.log, *.history) are preserved to show test results
 - Waveform databases (*.shm, *.trn) demonstrate successful runs
 - Xcelium build directories contain compilation artifacts
 
-## Notes
+## 💡 Notes
 
 - Developed and tested using Cadence Xcelium simulator
 - Project requires UVM library
