@@ -46,11 +46,10 @@ interface apb_if(input logic pclk, input logic rst_n);
 
 		penable <= 1;
 		wait(pready);
+		@(posedge pclk);
 
 		psel <= 0;
 		penable <= 0;
-
-		@(posedge pclk);
 
     	drvstart = 1'b0;
 	endtask : master_send_to_dut
@@ -83,5 +82,12 @@ interface apb_if(input logic pclk, input logic rst_n);
 		monstart = 1'b0;
 
 	endtask : collect_packet
+
+	property PSEL_PENAMBLE_PREADY;
+	      	@(posedge pclk)
+		 ##[0:$] psel ##1(psel && penable) ##[0:$] (psel && penable && pready) ##1 (!psel && !penable);
+	endproperty
+
+	A: assert property(PSEL_PENAMBLE_PREADY);
 
 endinterface : apb_if

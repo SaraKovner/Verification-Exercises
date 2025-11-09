@@ -6,7 +6,7 @@ Advanced verification exercise for APB (Advanced Peripheral Bus) protocol using 
 
 This project contains a complete verification environment for APB protocol including:
 - UVM Agent with Master and Slave drivers
-- Monitor for bus communication monitoring
+- Monitor for bus communication
 - Sequencer and Sequences for test scenario generation
 - Complete Environment with clock and reset handling
 
@@ -48,12 +48,12 @@ This testbench includes a `run.f` file for compilation. Refer to your simulation
 
 ## ✅ Verification Features
 
-- ✅ Complete APB protocol verification
-- ✅ Master and Slave transactions
-- ✅ Automatic bus monitoring
-- ✅ Clock and reset management
-- ✅ Full UVM methodology
-- ✅ Configurable test environment
+- Complete APB protocol verification
+- Master and Slave transactions
+- Automatic bus monitoring
+- Clock and reset management
+- Full UVM methodology
+- Configurable test environment
 
 ## 📜 APB Protocol
 
@@ -75,11 +75,7 @@ Waveform screenshots and databases are included to demonstrate:
 
 - Simulation logs (*.log, *.history) are preserved to show test results
 - Waveform databases (*.shm, *.trn) demonstrate successful runs
-- Xcelium build directories contain compilation artifacts
 
 ## 💡 Notes
 
 - Developed and tested using Cadence Xcelium simulator
-- Project requires UVM library
-- Configured for AWS labs environment (64-bit)
-- Includes ready-to-run configuration files

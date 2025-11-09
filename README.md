@@ -4,6 +4,13 @@ This repository contains advanced exercises in digital circuit verification.
 
 ## 📂 Directory Structure
 
+### 📁 Verilog
+**Basic Verilog exercises** focusing on fundamental digital design concepts.
+
+- **🔄 [Serial-to-Parallel](Verilog/serial_to_parallel/README.md)** - Basic serial data to parallel conversion with parameters
+- **⚡ [Edge Detector](Verilog/edge_detector/README.md)** - Simple edge detection with configurable edge type  
+- **⏰ [Clock Divider](Verilog/clock_divider/README.md)** - Clock frequency division (÷2, ÷8, ÷3 variants)
+
 ### 📁 SystemVerilog
 SystemVerilog exercises focusing on advanced testbenches.
 
@@ -14,48 +21,42 @@ Exercises using UVM (Universal Verification Methodology).
 
 - **🚌 [APB](UVM/APB/README.md)** - APB protocol verification with UVM
 
-### 📁 Verilog
-Basic Verilog exercises.
-
-- 🚧 Directory ready for future exercises
-
 ## ⚙️ System Requirements
 
-- 🖥️ SystemVerilog simulator with UVM support
-- 🔧 Appropriate simulation environment setup
-- ⚡ Synthesis tools (optional)
+- SystemVerilog simulator with UVM support
+- Appropriate simulation environment setup
 
 ## 🚀 Usage
 
 Each exercise contains configuration files and documentation. Refer to your simulation environment for execution procedures.
 
 ## 🗂️ File Structure
-
 ```
 Final Exercises/
+├── Verilog/
+│   ├── serial_to_parallel/
+│   ├── edge_detector/
+│   ├── clock_divider/
+│   └── README.md
 ├── SystemVerilog/
 │   └── Parallel-2-serial TB/
-├── UVM/
-│   └── APB/
-└── Verilog/
-    └── README.md
+└── UVM/
+    └── APB/
 ```
 
 ## 📖 Documentation
 
-- 📊 Waveform screenshots demonstrate expected simulation behavior
-- 📝 Log files show successful test execution
-- 📚 Each exercise includes reference materials for verification
+- Waveform screenshots demonstrate expected simulation behavior  
+- Log files show successful test execution  
+- Each exercise includes reference materials for verification
 
 ## 📋 Git Repository Notes
 
-- 📄 Log files (*.log, *.history) are included to show simulation results
-- 💾 Simulation databases and temporary files may be present for reference
-- 📦 Each exercise contains source files, testbenches, and configuration files
+- Log files (*.log, *.history) are included to show simulation results  
+- Each exercise contains source files, testbenches, and configuration files
 
 ## 💡 Notes
 
-- 🏢 These exercises were developed and tested using Cadence tools
-- ✅ Ensure your environment is properly set up before running exercises
-- ❓ For questions and issues, refer to the specific exercise README
-- 🎯 Log files demonstrate successful simulation runs
+- Developed and tested using Cadence tools  
+- Ensure your environment is properly set up before running exercises  
+- For questions and issues, refer to the specific exercise README

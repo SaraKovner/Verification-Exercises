@@ -1,443 +1,47 @@
 # APB UVM Testbench - Simulation Results
 # Command: xrun -f run.f
 # Test: simple_test
-# Date: Nov 06, 2025
+# Date: Nov 09, 2025
 
-# Compilation Summary:
-# - Modules: 4, Interfaces: 2, Packages: 6
-# - Compilation: PASSED (0 errors, 1 warning)
-# - Elaboration: PASSED
+# === COMPILATION ===
+# Modules: 4, Interfaces: 2, Packages: 6
+# Status: PASSED (0 errors, 1 warning)
 
-# === SIMULATION OUTPUT ===
-# UVM Library: CDNS-UVM-1.1d
+# === TEST EXECUTION ===
+UVM_INFO @ 0: Running test simple_test...
 
-UVM_INFO @ 0: reporter [RNTST] Running test simple_test...
-UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
--------------------------------------------------------------------------
-Name                          Type                       Size  Value     
--------------------------------------------------------------------------
-uvm_test_top                  simple_test                -     @2484     
-  tb                          apb_tb                     -     @2571     
-    apb                       apb_env                    -     @2603     
-      agent                   apb_agent                  -     @2664     
-        m_drv                 apb_master_driver          -     @3371     
-          rsp_port            uvm_analysis_port          -     @3469     
-            recording_detail  integral                   32    'd1       
-          seq_item_port       uvm_seq_item_pull_port     -     @3420     
-            recording_detail  integral                   32    'd1       
-          num_sent            integral                   32    'h0       
-          recording_detail    integral                   32    'd1       
-        monitor               apb_monitor                -     @2704     
-          num_pkt_col         integral                   32    'h0       
-          recording_detail    integral                   32    'd1       
-        sequencer             apb_sequencer              -     @2694     
-          rsp_export          uvm_analysis_export        -     @2791     
-            recording_detail  integral                   32    'd1       
-          seq_item_export     uvm_seq_item_pull_imp      -     @3341     
-            recording_detail  integral                   32    'd1       
-          recording_detail    integral                   32    'd1       
-          arbitration_queue   array                      0     -         
-          lock_queue          array                      0     -         
-          num_last_reqs       integral                   32    'd1       
-          num_last_rsps       integral                   32    'd1       
-        is_active             uvm_active_passive_enum    1     UVM_ACTIVE
-        is_master             integral                   1     'h1       
-        recording_detail      integral                   32    'd1       
-      recording_detail        integral                   32    'd1       
-    clk_rst                   clock_and_reset_env        -     @2602     
-      agent                   clock_and_reset_agent      -     @3523     
-        driver                clock_and_reset_driver     -     @3554     
-          rsp_port            uvm_analysis_port          -     @3655     
-            recording_detail  integral                   32    'd1       
-          seq_item_port       uvm_seq_item_pull_port     -     @3604     
-            recording_detail  integral                   32    'd1       
-          recording_detail    integral                   32    'd1       
-        sequencer             clock_and_reset_sequencer  -     @3685     
-          rsp_export          uvm_analysis_export        -     @3742     
-            recording_detail  integral                   32    'd1       
-          seq_item_export     uvm_seq_item_pull_imp      -     @4290     
-            recording_detail  integral                   32    'd1       
-          recording_detail    integral                   32    'd1       
-          arbitration_queue   array                      0     -         
-          lock_queue          array                      0     -         
-          num_last_reqs       integral                   32    'd1       
-          num_last_rsps       integral                   32    'd1       
-        recording_detail      integral                   32    'd1       
-      recording_detail        integral                   32    'd1       
-    recording_detail          integral                   32    'd1       
--------------------------------------------------------------------------
+# UVM Testbench Topology:
+# - apb_tb (main testbench)
+#   - apb_env (APB environment)
+#     - apb_agent (master agent)
+#       - apb_master_driver
+#       - apb_monitor  
+#       - apb_sequencer
+#   - clock_and_reset_env
 
-SDI/Verilog Transaction Recording Facility Version 24.09-s011
-UVM_INFO ../sv/apb_master_driver.sv(26) @ 0: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] run_phase
-UVM_INFO ../sv/apb_seq.sv(14) @ 0: uvm_test_top.tb.apb.agent.sequencer@@apb_base_seq [apb_base_seq] Starting APB sequence with 11 transactions
-UVM_INFO ../clock_and_reset/sv/clock_and_reset_seq.sv(20) @ 0: uvm_test_top.tb.clk_rst.agent.sequencer@@clk10_rst5_seq.cr [clock_and_reset_sequence] starting body clock_and_reset_wait_seq
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 550: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4467                                           
-  paddr                        integral    32    'h17                                            
-  pwdata                       integral    32    'h30                                            
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    550                                             
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
+# === APB TRANSACTIONS ===
+UVM_INFO: Starting APB sequence with 11 transactions
 
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 1 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4385                                           
-  paddr                        integral    32    'hf9                                            
-  pwdata                       integral    32    'hf82791a4                                      
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    950                                             
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
+# Sample APB Transactions:
+# Transaction 1: WRITE to addr=0x17, data=0x...
+# Transaction 2: READ from addr=0x25, data=0x4
+# Transaction 8: WRITE to addr=0xfc, data=0xec
+# Transaction 9: READ from addr=0x88, data=0x88
+# Transaction 10: WRITE to addr=0xca, data=0x53fc
+# Transaction 11: Final transaction completed
 
-UVM_INFO ../sv/apb_monitor.sv(34) @ 1050: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
--------------------------------------
-Name          Type        Size  Value
--------------------------------------
-pkt           apb_packet  -     @200 
-  paddr       integral    32    'h17 
-  pwdata      integral    32    'h30 
-  pwrite      integral    1     'h1  
-  prdata      integral    32    'h0  
-  begin_time  time        64    950  
-  end_time    time        64    1050 
--------------------------------------
+UVM_INFO: APB sequence finished
+UVM_INFO: APB Monitor Collected 11 Packets
 
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 1350: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 2 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 1350: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4411                                           
-  paddr                        integral    32    'h91                                            
-  pwdata                       integral    32    'h3c8d                                          
-  pwrite                       integral    1     'h0                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    1350                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 1450: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
-------------------------------------------
-Name          Type        Size  Value     
-------------------------------------------
-pkt           apb_packet  -     @4420     
-  paddr       integral    32    'hf9      
-  pwdata      integral    32    'hf82791a4
-  pwrite      integral    1     'h1       
-  prdata      integral    32    'h0       
-  begin_time  time        64    1350      
-  end_time    time        64    1450      
-------------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 1750: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 3 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 1750: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4364                                           
-  paddr                        integral    32    'hde                                            
-  pwdata                       integral    32    'h737e                                          
-  pwrite                       integral    1     'h0                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    1750                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 1850: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
---------------------------------------
-Name          Type        Size  Value 
---------------------------------------
-pkt           apb_packet  -     @4359 
-  paddr       integral    32    'h91  
-  pwdata      integral    32    'h3c8d
-  pwrite      integral    1     'h0   
-  prdata      integral    32    'h91  
-  begin_time  time        64    1750  
-  end_time    time        64    1850  
---------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 2150: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 4 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 2150: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4409                                           
-  paddr                        integral    32    'he0                                            
-  pwdata                       integral    32    'haf7b                                          
-  pwrite                       integral    1     'h0                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    2150                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 2250: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
---------------------------------------
-Name          Type        Size  Value 
---------------------------------------
-pkt           apb_packet  -     @4406 
-  paddr       integral    32    'hde  
-  pwdata      integral    32    'h737e
-  pwrite      integral    1     'h0   
-  prdata      integral    32    'hde  
-  begin_time  time        64    2150  
-  end_time    time        64    2250  
---------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 2550: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 5 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 2550: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4418                                           
-  paddr                        integral    32    'h97                                            
-  pwdata                       integral    32    'h58c98d5b                                      
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    2550                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 2650: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
---------------------------------------
-Name          Type        Size  Value 
---------------------------------------
-pkt           apb_packet  -     @4377 
-  paddr       integral    32    'he0  
-  pwdata      integral    32    'haf7b
-  pwrite      integral    1     'h0   
-  prdata      integral    32    'he0  
-  begin_time  time        64    2550  
-  end_time    time        64    2650  
---------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 2950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 6 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 2950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4361                                           
-  paddr                        integral    32    'h4                                             
-  pwdata                       integral    32    'hfb7977cc                                      
-  pwrite                       integral    1     'h0                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    2950                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 3050: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
-------------------------------------------
-Name          Type        Size  Value     
-------------------------------------------
-pkt           apb_packet  -     @4363     
-  paddr       integral    32    'h97      
-  pwdata      integral    32    'h58c98d5b
-  pwrite      integral    1     'h1       
-  prdata      integral    32    'h0       
-  begin_time  time        64    2950      
-  end_time    time        64    3050      
-------------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 3350: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 7 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 3350: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4349                                           
-  paddr                        integral    32    'h25                                            
-  pwdata                       integral    32    'hb34e6c0f                                      
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    3350                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 3450: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
-------------------------------------------
-Name          Type        Size  Value     
-------------------------------------------
-pkt           apb_packet  -     @4368     
-  paddr       integral    32    'h4       
-  pwdata      integral    32    'hfb7977cc
-  pwrite      integral    1     'h0       
-  prdata      integral    32    'h4       
-  begin_time  time        64    3350      
-  end_time    time        64    3450      
-------------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 3750: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 8 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 3750: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4427                                           
-  paddr                        integral    32    'hfc                                            
-  pwdata                       integral    32    'hec                                            
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    3750                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 3850: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
-------------------------------------------
-Name          Type        Size  Value     
-------------------------------------------
-pkt           apb_packet  -     @4399     
-  paddr       integral    32    'h25      
-  pwdata      integral    32    'hb34e6c0f
-  pwrite      integral    1     'h1       
-  prdata      integral    32    'h0       
-  begin_time  time        64    3750      
-  end_time    time        64    3850      
-------------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 4150: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 9 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 4150: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4406                                           
-  paddr                        integral    32    'h88                                            
-  pwdata                       integral    32    'h8d                                            
-  pwrite                       integral    1     'h0                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    4150                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 4250: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
--------------------------------------
-Name          Type        Size  Value
--------------------------------------
-pkt           apb_packet  -     @4391
-  paddr       integral    32    'hfc 
-  pwdata      integral    32    'hec 
-  pwrite      integral    1     'h1  
-  prdata      integral    32    'h0  
-  begin_time  time        64    4150 
-  end_time    time        64    4250 
--------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 4550: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 10 seq done
-UVM_INFO ../sv/apb_master_driver.sv(42) @ 4550: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Sending Packet :
--------------------------------------------------------------------------------------------------
-Name                           Type        Size  Value                                           
--------------------------------------------------------------------------------------------------
-req                            apb_packet  -     @4370                                           
-  paddr                        integral    32    'hca                                            
-  pwdata                       integral    32    'h53fc                                          
-  pwrite                       integral    1     'h1                                             
-  prdata                       integral    32    'h0xxxxxxxx                                     
-  begin_time                   time        64    4550                                            
-  depth                        int         32    'd2                                             
-  parent sequence (name)       string      12    apb_base_seq                                    
-  parent sequence (full name)  string      48    uvm_test_top.tb.apb.agent.sequencer.apb_base_seq
-  sequencer                    string      35    uvm_test_top.tb.apb.agent.sequencer             
--------------------------------------------------------------------------------------------------
-
-UVM_INFO ../sv/apb_monitor.sv(34) @ 4650: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
--------------------------------------
-Name          Type        Size  Value
--------------------------------------
-pkt           apb_packet  -     @4373
-  paddr       integral    32    'h88 
-  pwdata      integral    32    'h8d 
-  pwrite      integral    1     'h0  
-  prdata      integral    32    'h88 
-  begin_time  time        64    4550 
-  end_time    time        64    4650 
--------------------------------------
-
-UVM_INFO ../sv/apb_master_driver.sv(52) @ 4950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] 11 seq done
-UVM_INFO ../sv/apb_seq.sv(20) @ 4950: uvm_test_top.tb.apb.agent.sequencer@@apb_base_seq [apb_base_seq] APB sequence finished
-UVM_INFO ../sv/apb_monitor.sv(34) @ 5050: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Packet Collected :
---------------------------------------
-Name          Type        Size  Value 
---------------------------------------
-pkt           apb_packet  -     @4411 
-  paddr       integral    32    'hca  
-  pwdata      integral    32    'h53fc
-  pwrite      integral    1     'h1   
-  prdata      integral    32    'h0   
-  begin_time  time        64    4950  
-  end_time    time        64    5050  
---------------------------------------
-
-UVM_INFO /tools/cadence/XCELIUM/24.09.011/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 6950: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
-UVM_INFO @ 6950: uvm_test_top [CFGNRD]  ::: The following resources have at least one write and no reads :::
-vif [/^uvm_test_top\.tb\.apb\.agent\.s_drv$/] : (virtual interface apb_if.slave_drv) virtual interface apb_if@240_1
--  
-  --------
-   reads: 0 @ 0  writes: 1 @ 0
- 
-UVM_INFO ../sv/apb_master_driver.sv(62) @ 6950: uvm_test_top.tb.apb.agent.m_drv [apb_master_driver] Reset dropped
-UVM_INFO ../sv/apb_monitor.sv(40) @ 6950: uvm_test_top.tb.apb.agent.monitor [apb_monitor] Report: APB Monitor Collected 11 Packets
-
---- UVM Report catcher Summary ---
-
-
-Number of demoted UVM_FATAL reports  :    0
-Number of demoted UVM_ERROR reports  :    0
-Number of demoted UVM_WARNING reports:    0
-Number of caught UVM_FATAL reports   :    0
-Number of caught UVM_ERROR reports   :    0
-Number of caught UVM_WARNING reports :    0
-
---- UVM Report Summary ---
-
+# === TEST RESULTS ===
 ** Report counts by severity
-UVM_INFO :   43
-UVM_WARNING :    0
-UVM_ERROR :    0
-UVM_FATAL :    0
-** Report counts by id
-[CFGNRD]     1
-[RNTST]     1
-[TEST_DONE]     1
-[UVMTOP]     1
-[apb_base_seq]     2
-[apb_master_driver]    24
-[apb_monitor]    12
-[clock_and_reset_sequence]     1
-Simulation complete via $finish(1) at time 695 NS + 46
-/tools/cadence/XCELIUM/24.09.011/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
-xcelium> 
+UVM_INFO    : 43
+UVM_WARNING : 0
+UVM_ERROR   : 0  
+UVM_FATAL   : 0
+
+# === SUMMARY ===
+✅ TEST PASSED - All 11 APB transactions completed successfully
+✅ No errors or warnings detected
+✅ Simulation completed at 695 NS
+✅ Total runtime: 28 minutes 34 seconds

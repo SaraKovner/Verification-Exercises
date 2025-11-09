@@ -1,43 +1,34 @@
 # 🔌 Verilog Exercises
 
-This directory is designated for Verilog exercises.
+Basic Verilog exercises focusing on fundamental digital design concepts.
 
-## 🚧 Current Status
+## 📂 Directory Structure
 
-Directory is currently empty - ready for future exercises.
+### 🔄 Serial-to-Parallel Converter
+- **[Serial-to-Parallel](serial_to_parallel/README.md)** - Convert serial data stream to parallel output
 
-## 📅 Planned Exercises
+### ⚡ Edge Detector  
+- **[Edge Detector](edge_detector/README.md)** - Detect rising and falling edges of input signals
 
-This directory can contain:
-- Basic Verilog exercises
-- Combinational modules
-- Sequential modules
-- Simple testbenches
+### ⏰ Clock Divider
+- **[Clock Divider](clock_divider/README.md)** - Generate divided clock frequencies
 
-## 📂 Recommended Structure for Exercises
+## 📊 File Structure
 
 ```
 Verilog/
-├── basic_gates/
-├── counters/
-├── state_machines/
-└── arithmetic_units/
+├── serial_to_parallel/
+│   ├── waveforms/
+│   └── README.md
+├── edge_detector/
+│   ├── waveforms/
+│   └── README.md
+└── clock_divider/
+    ├── waveforms/
+    └── README.md
 ```
 
-## 📝 General Guidelines
+## 💡 Notes
 
-- Use `.v` extension for Verilog files
-- Use `_tb.v` extension for testbench files
-- Include comments in code
-- Use clear variable names
-
-## 🔧 Required Tools
-
-- Verilog simulator
-- Text editor with Verilog support
-- Synthesis tools (optional)
-
-## 📋 Git Repository Notes
-
-- When exercises are added, simulation logs will be preserved
-- Temporary simulation files should not be tracked
+These are **basic Verilog exercises** intended to practice fundamental digital design concepts.  
+For more advanced exercises in SystemVerilog and UVM, see the corresponding directories.
